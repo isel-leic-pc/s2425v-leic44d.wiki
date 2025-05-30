@@ -8,7 +8,7 @@
 * 15:30 - Not available, https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-03.git, Miguel Alves 51650 e Pedro Andrade 52123 
 
 ### Wednesday, 2025-06-04 (remote, via Zoom)
-* 14:00 - available, edit with repo URI and student numbers
+* 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-24 António Paulino - 50512 ; Jorge Albino - 51460
 * 15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-11   48321 / 47243
 
 ### Monday, 2025-06-09 (in person @ISEL)
