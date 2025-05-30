@@ -24,5 +24,5 @@
 
 ### Thursday, 2025-06-12 (remote, via Zoom)
 * 14:00 - available, edit with repo URI and student numbers
-* 15:30 - available, edit with repo URI and student numbers
+* 15:30 - 51700 e 51822
 
