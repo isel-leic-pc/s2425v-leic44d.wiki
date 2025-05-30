@@ -1,7 +1,7 @@
 ## Discussions for LEIC44D
 
 ### Monday, 2025-06-02 (in person @ISEL)
-* 14:00 - available, edit with repo URI and student numbers
+* 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-21.git, Bernardo Silva 52088, Hugo Leal 51454, Tomás Condeço 51771
 
 ### Tuesday, 2025-06-03 (in person @ISEL)
 * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-01.git, 51820 ; 51690 ; 50484.
