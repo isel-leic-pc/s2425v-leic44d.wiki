@@ -12,6 +12,7 @@
 * 15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-11   48321 / 47243
 
 ### Monday, 2025-06-09 (in person @ISEL)
+* 10:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-13, 50632 / 51733
 * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-09.git, Martim Gomes 51684
 
 ### Tuesday, 2025-06-10 (in person @ISEL)
