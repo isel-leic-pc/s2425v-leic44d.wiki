@@ -16,7 +16,7 @@
 
 ### Tuesday, 2025-06-10 (in person @ISEL)
 * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-06 51391 / 51689
-* 15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-20
+* 15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-20 , 51662 / 51665 / 51967 
 
 ### Wednesday, 2025-06-11 (remote, via Zoom)
 * 14:00 - available, edit with repo URI and student numbers
