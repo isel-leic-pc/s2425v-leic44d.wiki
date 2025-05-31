@@ -5,7 +5,7 @@
 
 ### Tuesday, 2025-06-03 (in person @ISEL)
 * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-01.git, 51820 ; 51690 ; 50484.
-* 15:30 - Not available, https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-03.git, Miguel Alves 51650 e Pedro Andrade 52123 
+* 15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-03.git, Miguel Alves 51650 e Pedro Andrade 52123 
 
 ### Wednesday, 2025-06-04 (remote, via Zoom)
 * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-24 António Paulino - 50512 ; Jorge Albino - 51460
