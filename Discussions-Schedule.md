@@ -11,19 +11,40 @@
 * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-24 António Paulino - 50512 ; Jorge Albino - 51460
 * 15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-11   48321 / 47243
 
-### Monday, 2025-06-09 (in person @ISEL)
-* 10:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-13, 50632 / 51733
-* 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-09.git, Martim Gomes 51684
+### Monday, 2025-06-09 (in person @ISEL) (CANCELLED)
+* ~~10:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-13, 50632 / 51733~~
+* ~~14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-09.git, Martim Gomes 51684~~
 
-### Tuesday, 2025-06-10 (in person @ISEL)
-* 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-06 51391 / 51689
-* 15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-20 , 51662 / 51665 / 51967 
+### Tuesday, 2025-06-10 (in person @ISEL) (CANCELLED)
+* ~~14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-06 51391 / 51689~~
+* ~~15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-20 , 51662 / 51665 / 51967~~
 
-### Wednesday, 2025-06-11 (remote, via Zoom)
-* 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-14, 50498
-* 15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-07, 51642, 51682
+### Wednesday, 2025-06-11 (remote, via Zoom) (CANCELLED)
+* ~~14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-14, 50498~~
+* ~~15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-07, 51642, 51682~~
 
-### Thursday, 2025-06-12 (remote, via Zoom)
-* 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-02 , 50514 / 49877 / 51548
-* 15:30 - 51700 e 51822
+### Thursday, 2025-06-12 (remote, via Zoom) (CANCELLED)
+* ~~14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-02 , 50514 / 49877 / 51548~~
+* ~~15:30 - 51700 e 51822~~
+
+### Wednesday, 2025-06-18 (remote, via Zoom)
+* 14:00 - available, edit with repo URI and student numbers
+* 15:30 - available, edit with repo URI and student numbers
+* 17:00 - available, edit with repo URI and student numbers
+
+### Monday, 2025-06-23 (in person @ISEL)
+* 14:00 - available, edit with repo URI and student numbers
+
+### Tuesday, 2025-06-24 (in person @ISEL)
+* 14:00 - available, edit with repo URI and student numbers
+* 15:30 - available, edit with repo URI and student numbers
+* 17:00 - available, edit with repo URI and student numbers
+
+### Wednesday, 2025-06-25 (remote, via Zoom)
+* 14:00 - available, edit with repo URI and student numbers
+* 15:30 - available, edit with repo URI and student numbers
+* 17:00 - available, edit with repo URI and student numbers
+
+
+
 
