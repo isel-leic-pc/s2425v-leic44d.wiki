@@ -33,7 +33,7 @@
 * 17:00 - available, edit with repo URI and student numbers
 
 ### Monday, 2025-06-23 (in person @ISEL)
-* 14:00 - available, edit with repo URI and student numbers
+* 14:00 - https://github.com/isel-leic-pc/s2425v-leic44d 51391/ 51689
 
 ### Tuesday, 2025-06-24 (in person @ISEL)
 * 14:00 - available, edit with repo URI and student numbers
