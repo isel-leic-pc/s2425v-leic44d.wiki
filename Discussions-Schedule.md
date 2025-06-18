@@ -30,7 +30,6 @@
 ### Wednesday, 2025-06-18 (remote, via Zoom)
 * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-02 , 50514 / 49877 / 51548
 * 15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-07, 51642, 51682
-* 17:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-20 , 51662 / 51665 / 51967
 
 ### Monday, 2025-06-23 (in person @ISEL)
 * 14:00 - https://github.com/isel-leic-pc/s2425v-leic44d 51391/ 51689
@@ -45,6 +44,17 @@
 * 15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-23, 50541
 * 17:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-09.git, Martim Gomes 51684
 
+### Monday, 2025-06-30 (in person @ISEL)
+* 10:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-20 , 51662 / 51665 / 51967
+* 14:00 - <available slot>
+* 15:30 - <available slot>
 
+### Tuesday, 2025-07-01 (remote, via Zoom)
+* 14:00 - <available slot>
 
+### Wednesday, 2025-07-02 (remote, via Zoom)
+* 10:30 - <available slot>
+* 14:00 - <available slot>
+* 15:30 - <available slot>
+* 17:00 - <available slot>
 
