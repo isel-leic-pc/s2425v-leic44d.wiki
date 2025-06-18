@@ -46,7 +46,7 @@
 
 ### Monday, 2025-06-30 (in person @ISEL)
 * 10:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-20 , 51662 / 51665 / 51967
-* 14:00 - available slot
+* 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-14 , 50498
 * 15:30 - available slot
 
 ### Tuesday, 2025-07-01 (remote, via Zoom)
