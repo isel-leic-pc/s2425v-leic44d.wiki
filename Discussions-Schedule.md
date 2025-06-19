@@ -37,7 +37,7 @@
 ### Tuesday, 2025-06-24 (in person @ISEL)
 * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-04 (47236, 50055)
 * 15:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-13, 50632 / 51733
-* 17:00 - 51700, 51822
+* 17:00 - available slot
 
 ### Wednesday, 2025-06-25 (remote, via Zoom)
 * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-05, 50475, 50499
@@ -47,7 +47,7 @@
 ### Monday, 2025-06-30 (in person @ISEL)
 * 10:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-20 , 51662 / 51665 / 51967
 * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-14 , 50498
-* 15:30 - available slot
+* 15:30 - 51700, 51822
 
 ### Tuesday, 2025-07-01 (remote, via Zoom)
 * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-24 António Paulino - 50512 ; Jorge Albino - 51460
