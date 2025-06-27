@@ -49,7 +49,7 @@
 * 14:00 - 51700, 51822
 
 ### Tuesday, 2025-07-01 (remote, via Zoom)
-~~ * 14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-24 António Paulino - 50512 ; Jorge Albino - 51460~~
+* ~~14:00 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-24 António Paulino - 50512 ; Jorge Albino - 51460~~
 
 
 ### Wednesday, 2025-07-02 (remote, via Zoom)
