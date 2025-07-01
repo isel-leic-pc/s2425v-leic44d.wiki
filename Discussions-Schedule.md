@@ -53,7 +53,7 @@
 
 
 ### Wednesday, 2025-07-02 (remote, via Zoom)
-* 10:30 - 51700, 51822
+* 10:30 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-12 - https://github.com/isel-leic-pc/s2425-2-leic44d-s2425-2-leic44d-team-10  -  51700, 51822
 * 14:00 - available slot
 * 15:30 - available slot
 * 17:00 - available slot
